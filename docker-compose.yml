@@ -14,6 +14,9 @@ services:
     env_file: .env
     depends_on:
       - db
+    volumes:
+      - media_data:/app/media
 
 volumes:
   db_data:
+  media_data:
